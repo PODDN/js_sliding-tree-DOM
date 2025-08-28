@@ -1,0 +1,2 @@
+document.querySelectorAll("li").forEach(function(e){var t=e.firstChild,n=document.createElement("span");n.textContent=t.textContent,e.replaceChild(n,t)}),document.querySelectorAll("span").forEach(function(e){e.addEventListener("click",function(e){var t=e.currentTarget.nextElementSibling;t&&"UL"===t.tagName&&("none"===t.style.display?t.style.display="block":t.style.display="none")})});
+//# sourceMappingURL=index.ed298258.js.map
